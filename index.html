@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ELORA SALON — Hair, Beauty &amp; Bridal Studio</title>
+  <meta name="description" content="ELORA SALON offers haircuts, styling, coloring, facials, bridal makeup, hair spa, and manicure &amp; pedicure services in a calm, welcoming space." />
+
+  <!-- Google Fonts: Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ==================== NAVBAR ==================== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="logo">
+        <span class="logo-mark"><i class="fa-solid fa-spa"></i></span>
+        <span class="logo-text">ELORA SALON</span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Main Navigation">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#gallery" class="nav-link">Gallery</a>
+        <a href="#contact" class="nav-link">Contact</a>
+        <a
+          href="https://wa.me/15550198234?text=Hello%20Elora%20Salon%2C%20I%20would%20like%20to%20book%20an%20appointment."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-primary nav-cta"
+        >
+          Book Appointment
+        </a>
+      </nav>
+
+      <button
+        class="hamburger"
+        id="hamburger"
+        type="button"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="nav-links"
+      >
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="hero" id="home">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <p class="hero-subtitle">Welcome to Elora Salon</p>
+        <h1 class="hero-title">Look Beautiful, Feel Confident</h1>
+        <p class="hero-description">
+          Thoughtful hair care, glowing skin treatments, and timeless bridal makeup in a calm, welcoming studio designed around your comfort.
+        </p>
+        <div class="hero-actions">
+          <a
+            href="https://wa.me/15550198234?text=Hello%20Elora%20Salon%2C%20I%20would%20like%20to%20book%20an%20appointment."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-primary"
+          >
+            <i class="fa-brands fa-whatsapp"></i> Book Appointment
+          </a>
+          <a href="#services" class="btn btn-outline-light">Explore Services</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ABOUT US ==================== -->
+    <section class="section about" id="about">
+      <div class="container about-grid">
+        <div class="about-image-wrap">
+          <img
+            src="images/about-salon.jpg"
+            alt="Experienced stylist working with a client at Elora Salon"
+            class="about-image"
+          />
+        </div>
+        <div class="about-content">
+          <span class="section-tag">About Us</span>
+          <h2 class="section-title">Personal Care by Experienced Professionals</h2>
+          <p class="about-text">
+            At Elora Salon, we believe great hair and skincare start with listening. Our neighborhood studio brings together a warm, unhurried atmosphere and years of hands-on salon expertise so every visit feels restorative.
+          </p>
+          <p class="about-text">
+            Our experienced team of stylists, colorists, and aestheticians stays current with gentle, modern techniques while tailoring every cut, color, and treatment to suit your natural texture, skin tone, and daily routine.
+          </p>
+          <div class="about-highlights">
+            <div class="highlight-item">
+              <i class="fa-solid fa-user-check"></i>
+              <div>
+                <strong>8+ Years Experience</strong>
+                <span>Certified stylists &amp; aestheticians</span>
+              </div>
+            </div>
+            <div class="highlight-item">
+              <i class="fa-solid fa-heart"></i>
+              <div>
+                <strong>Tailored Consultations</strong>
+                <span>Honest advice for your hair &amp; skin</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== OUR SERVICES ==================== -->
+    <section class="section services" id="services">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Our Services</span>
+          <h2 class="section-title">Carefully Crafted Beauty Treatments</h2>
+          <p class="section-subtitle">
+            Simple, transparent pricing with quality products and unhurried attention for every appointment.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <!-- 1. Haircut -->
+          <article class="service-card">
+            <div class="service-top">
+              <div class="service-icon"><i class="fa-solid fa-scissors"></i></div>
+              <span class="service-price">$35</span>
+            </div>
+            <h3 class="service-name">Haircut</h3>
+            <p class="service-desc">
+              Precision cut tailored to your face shape, followed by a relaxing wash and natural blow-dry finish.
+            </p>
+            <a
+              href="https://wa.me/15550198234?text=Hello%20Elora%20Salon%2C%20I%20would%20like%20to%20book%20a%20Haircut%20appointment."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-secondary service-btn"
+            >
+              Book Now
+            </a>
+          </article>
+
+          <!-- 2. Hair Styling -->
+          <article class="service-card">
+            <div class="service-top">
+              <div class="service-icon"><i class="fa-solid fa-wind"></i></div>
+              <span class="service-price">$45</span>
+            </div>
+            <h3 class="service-name">Hair Styling</h3>
+            <p class="service-desc">
+              Soft waves, sleek blowouts, or elegant updos crafted to hold comfortably for your special occasions.
+            </p>
+            <a
+              href="https://wa.me/15550198234?text=Hello%20Elora%20Salon%2C%20I%20would%20like%20to%20book%20a%20Hair%20Styling%20appointment."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-secondary service-btn"
+            >
+              Book Now
+            </a>
+          </article>
+
+          <!-- 3. Hair Coloring -->
+          <article class="service-card">
+            <div class="service-top">
+              <div class="service-icon"><i class="fa-solid fa-palette"></i></div>
+              <span class="service-price">$85</span>
+            </div>
+            <h3 class="service-name">Hair Coloring</h3>
+            <p class="service-desc">
+              Rich global color, root touch-ups, or soft balayage using ammonia-free, nourishing formulas.
+            </p>
+            <a
+              href="https://wa.me/15550198234?text=Hello%20Elora%20Salon%2C%20I%20would%20like%20to%20book%20a%20Hair%20Coloring%20appointment."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-secondary service-btn"
+            >
+              Book Now
+            </a>
+          </article>
+
+          <!-- 4. Facial -->
+          <article class="service-card">
+            <div class="service-top">
+              <div class="service-icon"><i class="fa-solid fa-leaf"></i></div>
+              <span class="service-price">$60</span>
+            </div>
+            <h3 class="service-name">Facial</h3>
+            <p class="service-desc">
+              Gentle deep cleansing, exfoliation, and hydrating facial massage to restore a fresh, natural glow.
+            </p>
+            <a
+              href="https://wa.me/15550198234?text=Hello%20Elora%20Salon%2C%20I%20would%20like%20to%20book%20a%20Facial%20appointment."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-secondary service-btn"
+            >
+              Book Now
+            </a>
+          </article>
+
+          <!-- 5. Bridal Makeup -->
+          <article class="service-card">
+            <div class="service-top">
+              <div class="service-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+              <span class="service-price">$180</span>
+            </div>
+            <h3 class="service-name">Bridal Makeup</h3>
+            <p class="service-desc">
+              Timeless, long-wearing bridal makeup and hair draping designed to look radiant in person and photos.
+            </p>
+            <a
+              href="https://wa.me/15550198234?text=Hello%20Elora%20Salon%2C%20I%20would%20like%20to%20book%20a%20Bridal%20Makeup%20appointment."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-secondary service-btn"
+            >
+              Book Now
+            </a>
+          </article>
+
+          <!-- 6. Hair Spa -->
+          <article class="service-card">
+            <div class="service-top">
+              <div class="service-icon"><i class="fa-solid fa-droplet"></i></div>
+              <span class="service-price">$50</span>
+            </div>
+            <h3 class="service-name">Hair Spa</h3>
+            <p class="service-desc">
+              Deep conditioning mask, soothing scalp massage, and warm steam therapy to revive dry, stressed hair.
+            </p>
+            <a
+              href="https://wa.me/15550198234?text=Hello%20Elora%20Salon%2C%20I%20would%20like%20to%20book%20a%20Hair%20Spa%20appointment."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-secondary service-btn"
+            >
+              Book Now
+            </a>
+          </article>
+
+          <!-- 7. Manicure & Pedicure -->
+         
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== GALLERY ==================== -->
+    <section class="section gallery" id="gallery">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Gallery</span>
+          <h2 class="section-title">Inside Elora Salon</h2>
+          <p class="section-subtitle">
+            A glimpse of our recent hair, skin, and bridal work.
+          </p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-item">
+            <img src="images/gallery-1.jpg" alt="Soft layered haircut and natural blowout" loading="lazy" />
+          </figure>
+          <figure class="gallery-item">
+            <img src="images/gallery-2.jpg" alt="Warm caramel balayage hair coloring" loading="lazy" />
+          </figure>
+          <figure class="gallery-item">
+            <img src="images/gallery-3.jpg" alt="Soft-glam bridal makeup and updo" loading="lazy" />
+          </figure>
+          <figure class="gallery-item">
+            <img src="images/gallery-4.jpg" alt="Relaxing facial massage treatment" loading="lazy" />
+          </figure>
+          <figure class="gallery-item">
+            <img src="images/gallery-5.jpg" alt="Manicure and nail care" loading="lazy" />
+          </figure>
+          <figure class="gallery-item">
+            <img src="images/about-salon.jpg" alt="Hairstyling session at Elora Salon" loading="lazy" />
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== WHY CHOOSE US ==================== -->
+    <section class="section why-us" id="why-us">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Why Choose Us</span>
+          <h2 class="section-title">What Makes Elora Special</h2>
+          <p class="section-subtitle">
+            We focus on the essentials: skilled hands, clean products, fair prices, and genuine care.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon"><i class="fa-solid fa-award"></i></div>
+            <h3>Professional Staff</h3>
+            <p>Trained, attentive stylists and beauty specialists who listen carefully to what you want.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon"><i class="fa-solid fa-seedling"></i></div>
+            <h3>Quality Products</h3>
+            <p>Trusted, salon-grade hair and skincare formulas chosen to nourish and protect.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon"><i class="fa-solid fa-tag"></i></div>
+            <h3>Affordable Prices</h3>
+            <p>Clear, honest pricing with no surprise add-ons, making regular self-care easy.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon"><i class="fa-solid fa-face-smile"></i></div>
+            <h3>Customer Satisfaction</h3>
+            <p>A clean, peaceful space where your comfort and confidence always come first.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT SECTION ==================== -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Contact Us</span>
+          <h2 class="section-title">Visit or Reach Out</h2>
+          <p class="section-subtitle">
+            Have a question or want to plan your visit? Call, message us on WhatsApp, or send a note below.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Contact Details -->
+          <div class="contact-info">
+            <div class="info-list">
+              <div class="info-item">
+                <span class="info-icon"><i class="fa-solid fa-phone"></i></span>
+                <div>
+                  <h4>Phone</h4>
+                  <a href="tel:+15550198234" class="info-link">+1 (555) 019-8234</a>
+                </div>
+              </div>
+
+              <div class="info-item">
+                <span class="info-icon"><i class="fa-brands fa-whatsapp"></i></span>
+                <div>
+                  <h4>WhatsApp</h4>
+                  <a
+                    href="https://wa.me/15550198234?text=Hello%20Elora%20Salon%2C%20I%20have%20a%20question."
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="info-link"
+                  >
+                    +1 (555) 019-8234 — Chat Now
+                  </a>
+                </div>
+              </div>
+
+              <div class="info-item">
+                <span class="info-icon"><i class="fa-solid fa-location-dot"></i></span>
+                <div>
+                  <h4>Salon Address</h4>
+                  <p>248 Maplewood Avenue, Suite 4B<br />Brookside, NY 11215</p>
+                </div>
+              </div>
+
+              <div class="info-item">
+                <span class="info-icon"><i class="fa-regular fa-clock"></i></span>
+                <div>
+                  <h4>Opening Hours</h4>
+                  <p>Tue – Sat: 9:30 AM – 7:30 PM<br />Sunday: 10:30 AM – 5:00 PM (Closed Mon)</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-socials">
+              <span class="socials-label">Follow Us:</span>
+              <a
+                href="https://www.instagram.com/elorasalon"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Elora Salon on Instagram"
+                class="social-pill"
+              >
+                <i class="fa-brands fa-instagram"></i> Instagram
+              </a>
+              <a
+                href="https://www.facebook.com/elorasalon"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Elora Salon on Facebook"
+                class="social-pill"
+              >
+                <i class="fa-brands fa-facebook-f"></i> Facebook
+              </a>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <form class="contact-form" id="contact-form" novalidate>
+            <h3>Send Us a Message</h3>
+
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" name="name" placeholder="Your name" required />
+              <span class="error-text" id="name-error"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="e.g. (555) 123-4567" required />
+              <span class="error-text" id="phone-error"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required />
+              <span class="error-text" id="email-error"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Tell us which service you're interested in..." required></textarea>
+              <span class="error-text" id="message-error"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary form-submit">Send Message</button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="logo footer-logo">
+          <span class="logo-mark"><i class="fa-solid fa-spa"></i></span>
+          <span class="logo-text">ELORA SALON</span>
+        </a>
+        <p class="footer-about">
+          A warm, welcoming beauty studio dedicated to thoughtful hair care, skincare, and bridal artistry.
+        </p>
+        <div class="footer-socials">
+          <a
+            href="https://www.instagram.com/elorasalon"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Instagram"
+          >
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+          <a
+            href="https://www.facebook.com/elorasalon"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Facebook"
+          >
+            <i class="fa-brands fa-facebook-f"></i>
+          </a>
+          <a
+            href="https://wa.me/15550198234?text=Hello%20Elora%20Salon%2C%20I%20would%20like%20to%20book%20an%20appointment."
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="WhatsApp"
+          >
+            <i class="fa-brands fa-whatsapp"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-contact">
+        <h4>Contact Details</h4>
+        <ul>
+          <li>
+            <i class="fa-solid fa-phone"></i>
+            <a href="tel:+15550198234">+1 (555) 019-8234</a>
+          </li>
+          <li>
+            <i class="fa-brands fa-whatsapp"></i>
+            <a
+              href="https://wa.me/15550198234?text=Hello%20Elora%20Salon%2C%20I%20would%20like%20to%20book%20an%20appointment."
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              WhatsApp Chat
+            </a>
+          </li>
+          <li>
+            <i class="fa-solid fa-location-dot"></i>
+            <span>248 Maplewood Ave, Suite 4B, Brookside, NY</span>
+          </li>
+          <li>
+            <i class="fa-regular fa-clock"></i>
+            <span>Tue–Sat: 9:30 AM – 7:30 PM</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; <span id="year"></span> ELORA SALON. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Custom Script -->
+  <script src="script.js"></script>
+</body>
+</html>
